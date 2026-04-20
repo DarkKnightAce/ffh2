@@ -35461,7 +35461,7 @@
             <FavoriteReligion>NONE</FavoriteReligion>
             <Traits>
                  <Trait>
-                    <TraitType>TRAIT_BARBARIAN</TraitType>
+                    <TraitType>TRAIT_AGGRESSIVE</TraitType>
                     <bTrait>1</bTrait>
                  </Trait>
                  <Trait>

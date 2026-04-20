@@ -555,12 +555,12 @@
 			<bAdaptive>0</bAdaptive>
 			<bAgnostic>0</bAgnostic>
 			<bAssimilation>0</bAssimilation>
-			<bBarbarianAlly>1</bBarbarianAlly>
+			<bBarbarianAlly>0</bBarbarianAlly>
 			<bIgnoreFood>0</bIgnoreFood>
 			<bInsane>0</bInsane>
 			<bSelectable>0</bSelectable>
 			<bSprawling>0</bSprawling>
-			<iFreeXPFromCombat>0</iFreeXPFromCombat>
+			<iFreeXPFromCombat>1</iFreeXPFromCombat>
 			<iMaxCities>-1</iMaxCities>
 			<iPillagingGold>0</iPillagingGold>
 			<iStartingGold>0</iStartingGold>
@@ -569,13 +569,23 @@
 			<ExtraYieldThresholds/>
 			<TradeYieldModifiers/>
 			<CommerceChanges/>
-			<CommerceModifiers>
-				<iCommerce>0</iCommerce>
-				<iCommerce>-10</iCommerce>
-				<iCommerce>0</iCommerce>
-			</CommerceModifiers>
-			<FreePromotions/>
-			<FreePromotionUnitCombats/>
+			<CommerceModifiers/>
+			<FreePromotions>
+				<FreePromotion>
+					<PromotionType>PROMOTION_WILDMAN</PromotionType>
+					<bFreePromotion>1</bFreePromotion>
+				</FreePromotion>
+			</FreePromotions>
+			<FreePromotionUnitCombats>
+				<FreePromotionUnitCombat>
+					<UnitCombatType>UNITCOMBAT_MELEE</UnitCombatType>
+					<bFreePromotionUnitCombat>1</bFreePromotionUnitCombat>
+				</FreePromotionUnitCombat>
+				<FreePromotionUnitCombat>
+					<UnitCombatType>UNITCOMBAT_RECON</UnitCombatType>
+					<bFreePromotionUnitCombat>1</bFreePromotionUnitCombat>
+				</FreePromotionUnitCombat>
+			</FreePromotionUnitCombats>
 		</TraitInfo>
 		<TraitInfo>
 			<Type>TRAIT_RAIDERS</Type>

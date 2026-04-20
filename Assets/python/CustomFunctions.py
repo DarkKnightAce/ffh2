@@ -42,6 +42,8 @@ class CustomFunctions:
 
       if unit.isHasPromotion(gc.getInfoTypeForString('PROMOTION_TOUGH1')) == False and unit.isHasPromotion(gc.getInfoTypeForString('PROMOTION_WIMPY1')) == False:
         iTough = CyGame().getSorenRandNum(100, "Toughness")
+        if pPlayer.hasTrait(gc.getInfoTypeForString('TRAIT_BARBARIAN')):
+          iTough -= 4
         if iTough < 2:
           unit.setHasPromotion(gc.getInfoTypeForString('PROMOTION_TOUGH5'), True)
         if iTough < 6:
@@ -63,7 +65,10 @@ class CustomFunctions:
         if iTough > 60:
           unit.setHasPromotion(gc.getInfoTypeForString('PROMOTION_WIMPY1'), True)
 
-      if CyGame().getSorenRandNum(20, "RandomHero") == 1:
+      iHero = 5
+      if pPlayer.hasTrait(gc.getInfoTypeForString('TRAIT_BARBARIAN')):
+        iHero += 1
+      if CyGame().getSorenRandNum(100, "RandomHero") < iHero:
         if unit.baseCombatStr() > 1:
           self.unitAptitude(unit)
           sMsg = 'An unusally skilled ' + str( unit.getName() ) + ' has become apparent!'

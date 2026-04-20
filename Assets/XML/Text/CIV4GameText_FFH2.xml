@@ -26002,6 +26002,14 @@
         <Italian>[ICON_BULLET]%D1% to work rate</Italian>
         <Spanish>[ICON_BULLET]%D1% to work rate</Spanish>
     </TEXT>
+	<TEXT>
+        <Tag>TXT_KEY_PROMOTION_WILDMAN</Tag>
+        <English>Wildman</English>
+        <French>Wildman</French>
+        <German>Wildman</German>
+        <Italian>Wildman</Italian>
+        <Spanish>Wildman</Spanish>
+    </TEXT>
     <TEXT>
         <Tag>TXT_KEY_RELIGION_ASHEN_PEDIA</Tag>
         <English>[TAB]Mages spent weeks in meditation, exploring the farthest reaches of the ethereal world. The demands of the body were ignored, and they survived sustained only by magic. Their efforts were rewarded, a sentience was contacted, dark and horrible. It whispered secrets into the mages' minds, secrets of necromancy, diseases, sacrificial rites. It promised power in exchange for their blood, and they freely gave it.[PARAGRAPH:2]State Religion allows access to:[PARAGRAPH:1][TAB]Infernal Altar (building)[PARAGRAPH:1][TAB]Diseased Corpse (unit)[PARAGRAPH:1][TAB]Ritualist (unit)[PARAGRAPH:1][TAB]Beast of Agares (national unit)[PARAGRAPH:1][TAB]Rosier the Fallen (world unit)[PARAGRAPH:1][TAB]Mardero (world unit)[PARAGRAPH:1][TAB]Sacrifice the Weak (civic)[PARAGRAPH:1][TAB]Corruption of Spirit (technology)</English>
@@ -31522,11 +31530,11 @@
     </TEXT>
     <TEXT>
         <Tag>TXT_KEY_TRAIT_BARBARIAN_ALLY_HELP</Tag>
-        <English>[NEWLINE][SPACE][SPACE][ICON_BULLET]Leader starts at peace with the Barbarians</English>
-        <French>[NEWLINE][SPACE][SPACE][ICON_BULLET]Le Dirigeant commence en paix avec les Barbares</French>
-        <German>[NEWLINE][SPACE][SPACE][ICON_BULLET]Anführer startet in Frieden mit den Barbaren</German>
-        <Italian>[NEWLINE][SPACE][SPACE][ICON_BULLET]Leader starts at peace with the Barbarians</Italian>
-        <Spanish>[NEWLINE][SPACE][SPACE][ICON_BULLET]Leader starts at peace with the Barbarians</Spanish>
+        <English>[NEWLINE][SPACE][SPACE][ICON_BULLET]Melee and Recon units heal faster in neutral and enemy territory.[NEWLINE][SPACE][SPACE][ICON_BULLET]Units are more likely to be tough and to be unusually skilled.</English>
+        <French>[NEWLINE][SPACE][SPACE][ICON_BULLET]Melee and Recon units heal faster in neutral and enemy territory.[NEWLINE][SPACE][SPACE][ICON_BULLET]Units are more likely to be tough and to be unusually skilled.</French>
+        <German>[NEWLINE][SPACE][SPACE][ICON_BULLET]Melee and Recon units heal faster in neutral and enemy territory.[NEWLINE][SPACE][SPACE][ICON_BULLET]Units are more likely to be tough and to be unusually skilled.</German>
+        <Italian>[NEWLINE][SPACE][SPACE][ICON_BULLET]Melee and Recon units heal faster in neutral and enemy territory.[NEWLINE][SPACE][SPACE][ICON_BULLET]Units are more likely to be tough and to be unusually skilled.</Italian>
+        <Spanish>[NEWLINE][SPACE][SPACE][ICON_BULLET]Melee and Recon units heal faster in neutral and enemy territory.[NEWLINE][SPACE][SPACE][ICON_BULLET]Units are more likely to be tough and to be unusually skilled.</Spanish>
     </TEXT>
     <TEXT>
         <Tag>TXT_KEY_TRAIT_BARBARIAN_SHORT</Tag>
